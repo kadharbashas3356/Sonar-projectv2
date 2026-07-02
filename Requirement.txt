@@ -1,0 +1,5 @@
+Sonar project:
+
+Pandas
+scikit-Learn
+NumPy
